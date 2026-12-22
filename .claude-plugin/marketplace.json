@@ -1,0 +1,17 @@
+{
+  "name": "khaime",
+  "owner": {
+    "name": "Khaime",
+    "url": "https://khaime.com"
+  },
+  "metadata": {
+    "description": "Khaime's plugin for Claude: build and run your Khaime store."
+  },
+  "plugins": [
+    {
+      "name": "khaime",
+      "source": "./",
+      "description": "Build and run a Khaime store from Claude: design the store's own website, write its pages, add photos and products."
+    }
+  ]
+}
