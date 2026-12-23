@@ -1,7 +1,7 @@
 {
   "name": "khaime",
   "description": "Build and run a Khaime store from Claude: design the store's own website, write its pages, add photos and products.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Khaime",
     "url": "https://khaime.com"
