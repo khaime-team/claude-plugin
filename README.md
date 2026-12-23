@@ -4,7 +4,7 @@ Build and run your Khaime store by talking to Claude. Ask "build my website" and
 
 Claude can also answer questions about your store: orders, products, customers, sales and visitors.
 
-You need a Khaime store with a plan that includes AI assistants.
+You need a Khaime store. Building your website and adding products work on every plan. Questions about sales, orders, customers and visitors need the Premium plan or higher.
 
 ## Install in Claude Code
 
