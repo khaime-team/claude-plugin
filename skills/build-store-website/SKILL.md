@@ -62,6 +62,30 @@ Before you write a section, list Home's sections in order, with the shopper's qu
 
 You also choose how the page of each product, the bag and checkout look, with `product.layout` and `bag.look`. Choose them for this business, not by habit.
 
+## Photos come first
+
+Photos decide more than anything else whether a shop looks real, so get them in and look at them before you choose colours or write a section.
+
+Photos must belong to the owner, or be ones they have the right to use. Ask before you use any photo they did not give you.
+
+- **A photo already online:** call `khaime_add_photo` with its https address. It answers with the photo's Khaime address, its size and a small copy to look at.
+- **A photo on the owner's computer:** call `khaime_create_photo_upload_link`, then send the file with the curl command it gives you. Each link takes one photo and lasts ten minutes. If you cannot run commands, ask the owner to put the photo online somewhere or to upload it in Khaime themselves.
+- **The products' own photos:** call `khaime_view_photos` with the product ids. You need to know what the shopper will see in the grid.
+
+Add several photos at the same time. If one cannot be fetched, carry on and try it again before you save.
+
+Then look, and note for each photo: what is in it, where the subject sits, its strongest colour, whether the background is plain or busy, whether it is wide or tall, and whether it is good enough to be shown large. Use that:
+
+- **Colours from the photos.** The page's background and brand blocks should sit well beside the real photos, not beside photos you imagined.
+- **The best photo goes biggest**, in the opening or full width. A weak, dark or small photo stays small, or is left out. One photo shown large beats four shown at the same size.
+- **Crop on purpose.** Choose the box's shape for the photo: a tall subject in a wide strip loses its head. Set `focus` to the side the subject is on. Cropping in close on leather, food or cloth is a good second use of a strong photo.
+- **Do not show the same picture twice near each other.** If a page photo is also a product's photo, keep it away from that product's card, or crop it so it reads as another picture.
+- **Words over a photo** only where the photo is calm, and with a cover. When the subject fills the photo, put the words beside it or under it.
+- **Give photos different sizes and shapes** down the page. A row of equal boxes looks like a catalogue.
+- **Describe what is there.** `alt` says what you saw, not what you hoped for.
+
+Put each photo in as you write its section, with `src` on the Image part. The save tells you about any space still empty: fill it, or take the space out of the design. After saving, change a photo with `khaime_update_website_page`; it takes only photos added to Khaime.
+
 ## Make it this shop and no other
 
 The parts of a shop are familiar on purpose. What makes it theirs is how they look and what they say. Decide these before you write any section, and tell the owner in plain words:
@@ -85,7 +109,7 @@ What makes it good:
 - **Vary the shape** of the sections around the products: uneven columns, a full-width photo with words over it, a wide photo beside a tall one, a strip of short reasons. Use at most two blocks of solid colour on a page, and keep them short.
 - **Use movement where it helps someone shop**, such as a slider that opens with two or three real products, or a row of cards to swipe on a phone. One slider on a page is usually enough. Never put something shoppers need only on a later slide.
 - **Keep words short.** A heading, one or two sentences, a button. Headings large enough to lead, but never so large that they push the products off the first screens.
-- **Only as many photo spaces as there are photos.** Ask how many the owner has. An empty photo space looks broken, so with few photos let the product grid do the work.
+- **Only as many photo spaces as there are photos.** One photo can appear twice when the crops look like two pictures. An empty photo space looks broken, so with few photos let the product grid do the work.
 - **Do not hide a key fact in a product card.** A card shows about two lines of the description and cuts the rest. If shoppers choose by heat, size or material, show it in a section of its own as well.
 - **Style the product cards** to match, the same on Home and Shop: photo shape, price, button.
 - **Real words.** Write what the owner told you, in their voice. Never invent facts, prices, reviews, awards or customer names, and never stretch one: "the score is in the description" does not mean it is printed on the jar. Before you save, check each claim on each page against the brief and the product descriptions, and take out what neither says. If you need a fact, ask.
@@ -109,18 +133,7 @@ Read a page with `khaime_get_website_page` and change it with `khaime_update_web
 
 - **Policies** start with a line asking for the text. Ask the owner for their real rules on delivery, returns and personal data. Do not make them up.
 - **Contact details** (email, phone, address) come from the store's settings in Khaime. If they are wrong, tell the owner where to change them rather than typing them into a page.
-- **Every photo's description** must match the photo that is really there. Update it when you add the photo.
-
-## Add photos
-
-Photos must belong to the owner, or be ones they have the right to use. Ask before you use any photo they did not give you.
-
-- **A photo already online:** call `khaime_add_photo` with its https address.
-- **A photo on the owner's computer:** call `khaime_create_photo_upload_link`, then send the file with the curl command it gives you. Each link takes one photo and lasts ten minutes. If you cannot run commands, ask the owner to put the photo online somewhere or to upload it in Khaime themselves.
-
-Put the owner's photos in before you call the design finished: a page with empty photo spaces is not ready to show anyone. If a space has no photo, take the space out of the design.
-
-Each returns a Khaime address. Put that address in a photo field with `khaime_update_website_page`. Photo fields take only photos added this way.
+- **Every photo's description** must match the photo that is really there. Update it when you change the photo.
 
 ## Add products
 
