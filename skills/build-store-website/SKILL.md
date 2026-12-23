@@ -46,9 +46,11 @@ Look at the store's products with `khaime_search_products` before you design: ho
 Fill the rest by asking what this shopper needs to know before they pay for this product, and build one section for each answer that matters. Someone choosing a sauce asks how hot it is and what to eat it with. Someone buying a bag asks what fits inside and whether it can be repaired. Someone buying a sofa asks if it goes through the door. Turn the answer into something people can use to choose, such as a scale, a comparison, a size guide, a set of steps, a calendar or products grouped by need, with a link or a product beside it.
 
 - **At least one section must be impossible for a shop in another trade to use.** If you could keep its layout and only change its words, it does not count.
-- **Do not build the usual page**: an opening with words on one side and a photo on the other, a product grid, a strip of four icons, one product beside a big photo, a short story, questions, a coloured band with a button. Everybody gets that page. Use one or two of those shapes when they are truly the best answer, never the whole run.
+- **Do not build the usual page**: an opening with words on one side and a photo on the other, or with big words at the left of one darkened photo, a product grid, a strip of four icons, one product beside a big photo, a short story, questions, a coloured band with a button. Everybody gets that page. Use one or two of those shapes when they are truly the best answer, never the whole run.
 - Four strong sections are better than seven ordinary ones. Put stories on About and questions on Contact unless they help someone buy.
 - Show reviews only if the store has real ones, and collections only if it has them.
+
+**The opening decides whether the shop looks like any other.** Start from the layout you were given, then make it one that would make no sense for a shop in another trade. If it cannot work with this shop's photos or products, sketch three others in one line each, drop the first one you thought of, and keep the one furthest from the usual. Words laid over a photo need a dark cover at every screen size, or a block of plain colour behind them.
 
 Before you write a section, list Home's sections in order, with the shopper's question each one answers. Cross out any that would sit just as well on another store's page, and replace it or leave it out.
 
@@ -56,7 +58,9 @@ Before you write a section, list Home's sections in order, with the shopper's qu
 
 **Shop** is a tool for finding things: a short heading, then products at once. No tall banner above them.
 
-The header (logo, menu, search, account, cart) and the footer are drawn on every page for you. Choose the look that fits with `header.layout`, `header.logoSize`, `footer.style` and `footer.newsletter`.
+**The header and the footer are yours to design too**, with `write_header` and `write_footer`. They are on every page and are the first and last thing a shopper sees, so they decide more than any section whether two shops look alike. The usual header, with the logo on the left, links in the middle and icons on the right, is what everybody gets. `khaime_start_store_design` gives this shop its own starting layout for the header, the opening, the footer and the product cards, different from the next shop's. Build that layout, in the way that suits this business. A moving line of words at the top is what other shops already have: add one only if the owner has news that changes. The footer is a place to say something only this shop can say, not a list of links under a big name. The menu, search, account, bag and sign-up keep working whatever they look like.
+
+You also choose how the page of each product, the bag and checkout look, with `product.layout` and `bag.look`. Choose them for this business, not by habit.
 
 ## Make it this shop and no other
 
@@ -71,7 +75,7 @@ Then test both ways. Swap the store's name for a competitor's: if the site still
 
 1. Call `khaime_start_store_design`. Home, About and Contact start empty. Shop and the two policy pages start plain and working.
 2. Read `khaime_list_parts`. It has every part you can use, the settings and the rules.
-3. Set the theme first with `khaime_update_store_design`: every colour, both fonts, and the header and footer.
+3. Set the theme first with `khaime_update_store_design`: every colour, both fonts, and the look of the product page and bag. Then write the header and the footer.
 4. Write the sections, one page at a time, with `write_section`.
 
 What makes it good:
@@ -79,6 +83,7 @@ What makes it good:
 - **Fill the space.** A wide screen that is half empty looks unfinished. Put a photo, products or a second column there, or make the section narrower and shorter.
 - **Line up with the header.** Put each section's parts in the page-width box `khaime_list_parts` gives, so the page's edges meet the logo and the cart.
 - **Vary the shape** of the sections around the products: uneven columns, a full-width photo with words over it, a wide photo beside a tall one, a strip of short reasons. Use at most two blocks of solid colour on a page, and keep them short.
+- **Use movement where it helps someone shop**, such as a slider that opens with two or three real products, or a row of cards to swipe on a phone. One slider on a page is usually enough. Never put something shoppers need only on a later slide.
 - **Keep words short.** A heading, one or two sentences, a button. Headings large enough to lead, but never so large that they push the products off the first screens.
 - **Only as many photo spaces as there are photos.** Ask how many the owner has. An empty photo space looks broken, so with few photos let the product grid do the work.
 - **Do not hide a key fact in a product card.** A card shows about two lines of the description and cuts the rest. If shoppers choose by heat, size or material, show it in a section of its own as well.
